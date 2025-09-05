@@ -1,0 +1,117 @@
+.card {
+  width: 500px;                  
+  height: auto;
+  background: linear-gradient(to right, #d7e9f7, #a1c4fd);
+  border-radius: 8px;
+  margin: 50px auto;
+  display: flex;  
+  flex-wrap: wrap;   
+  justify-content: space-between; 
+  padding: 10px 20px;  
+  box-sizing: border-box;
+  align-items: flex-start; 
+}
+
+.left {
+  text-align: left;
+}
+.right {
+  text-align: right;
+}
+
+.left h2, .right h2 {
+  margin: 0;
+  padding: 1;
+}
+.left h3, .right h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.image img {
+  width: 47px;
+  height: 66px;
+  margin-top: 4px;   
+}
+.pp{
+     width: 100%;    
+     display: flex;
+     justify-content: flex-start;
+     padding-top: 10px;
+     box-sizing: border-box;
+}
+.pp img{
+   width: 67px;
+   height: 62px;
+   margin-top: 4px; 
+}
+.pn {
+ width: 100%;
+  text-align: center;
+  margin-top: -62px;
+  padding-right: -26px;
+  color: skyblue;
+}
+.pn h3, h4, h2{
+  margin: 0;
+  padding: 0;
+}
+.qr {
+  margin-left: auto;
+  margin-top: -133px;
+  align-self: flex-end;
+}
+.qr img{
+    width: 66px;
+    height: 66px;
+}
+.name {
+    width: 100%;
+    text-align: start;
+}
+.name h6, h5{
+  margin: 0;
+  padding: 0;
+}
+.cl {
+  color: rgb(14, 127, 171);
+  font-size: 12px;
+}
+.cl1 {
+  color: rgb(14, 127, 171);
+  font-size: 12px;
+}
+.pan {
+  font-weight: bold;
+  color: black;
+}
+.mid {
+   display: flex;
+  justify-content: space-between;
+  color: rgb(14, 127, 171);
+  font-size: 8px;
+  font-weight: bold;
+}
+.si {
+  font-size: 12px;
+  color: black;
+}
+.sign-box {
+  align-items: center;
+  justify-content: center;
+width: 120px;
+height: 30px;
+background-color: white;
+margin-right: 131px;
+}
+.null{
+padding-top: 22px;
+    color: black;
+    font-size: 10px;
+    font-weight: bold;
+    padding-left: 17px;
+}
+.date {
+  font-size: 10px;
+  padding-top: 10px;
+}

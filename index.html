@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Signup</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e9ebee;
+        }
+
+        /* Header */
+        .box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #2e6bd6;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        .face {
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        .raz input {
+            padding: 5px;
+            margin-right: 5px;
+            border-radius: 3px;
+            border: none;
+        }
+
+        .raz button {
+            background-color: #7ca6de;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .raz a {
+            color: white;
+            font-size: 12px;
+            text-decoration: none;
+            margin-left: 10px;
+        }
+
+        .raz a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main container */
+        .box2 {
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .main-container {
+            display: flex;
+            gap: 50px;
+            align-items: flex-start;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        /* Left side text + image */
+        .left-text {
+            max-width: 500px;
+        }
+
+        .left-text h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .left-text img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Signup form */
+        .box4 {
+            background-color: white;
+            padding: 30px;
+            width: 600px; /* Form wide according to image */
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+        }
+
+        .box4 h2 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .box4 p {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .name-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .name-row input,
+        .box4 input[type="text"],
+        .box4 input[type="password"] {
+            flex: 1;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .dob-row {
+            margin-bottom: 15px;
+        }
+
+        .dob-row label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .dob-row select {
+            padding: 6px;
+            margin-right: 5px;
+            border-radius: 5px;
+        }
+
+        .gender-row {
+            margin-bottom: 15px;
+        }
+
+        .gender-row label {
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .sms-notice {
+            font-size: 12px;
+            color: #606770;
+            margin-bottom: 15px;
+        }
+
+        .sms-notice a {
+            color: #1877f2;
+            text-decoration: none;
+        }
+
+        .sms-notice a:hover {
+            text-decoration: underline;
+        }
+
+        #signupBtn {
+            width: 100%;
+            padding: 12px;
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #signupBtn:hover {
+            background-color: #165ec9;
+        }
+
+        /* Responsive */
+        @media(max-width: 1024px) {
+            .main-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .box4 {
+                width: 90%;
+            }
+            .left-text {
+                max-width: 90%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="box">
+            <div class="face">facebook</div>
+            <div class="raz">
+                <input type="text" placeholder="Email or Phone">
+                <input type="password" placeholder="Password">
+                <button type="button">Log In</button>
+                <a href="#">Forgotten password?</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <div class="box2">
+        <div class="main-container">
+            <!-- Left side text + image -->
+            <div class="left-text">
+                <h1>Facebook helps you connect and share with the people in your life.</h1>
+                <img src="https://i.postimg.cc/Wb7QX00n/OBa-Vg52wt-TZ.png" alt="networking">
+            </div>
+
+            <!-- Signup form -->
+            <div class="box4">
+                <h2>Create New Account</h2>
+                <p>It's free and always will be</p>
+
+                <div class="name-row">
+                    <input type="text" placeholder="First Name">
+                    <input type="text" placeholder="Surname">
+                </div>
+
+                <input type="text" placeholder="Mobile Number or Email address">
+                <input type="password" placeholder="New Password">
+
+                <div class="dob-row">
+                    <label>Date of Birth</label>
+                    <select><option selected>15</option><option>1</option><option>2</option></select>
+                    <select><option selected>May</option><option>January</option><option>February</option></select>
+                    <select><option selected>2000</option><option>1999</option><option>1998</option></select>
+                </div>
+
+                <div class="gender-row">
+                    <label><input type="radio" name="gender" checked> Male</label>
+                    <label><input type="radio" name="gender"> Female</label>
+                    <label><input type="radio" name="gender"> Custom</label>
+                </div>
+
+                <div class="sms-notice">
+                    <input type="checkbox" checked disabled> Receive SMS notifications
+                    <p>By clicking Sign Up, you agree to our <a href="#">Terms</a>, <a href="#">Data Policy</a>, and <a href="#">Cookies Policy</a>.</p>
+                </div>
+
+                <button id="signupBtn">Sign Up</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

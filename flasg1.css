@@ -1,0 +1,87 @@
+/* ===== Page base ===== */
+* { box-sizing: border-box; }
+body {
+  margin: 24px;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  background: #fafafa;
+  color: #111;
+}
+h1 { text-align: center; margin-bottom: 22px; }
+
+/* ===== Grid of cards ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.card {
+  background: #fff;
+  padding: 14px;
+  border: 1px solid #e7e7e7;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  text-align: center;
+}
+.name { margin: 10px 0 2px; font-weight: 600; }
+
+/* ===== Flag base size ===== */
+.flag {
+  width: 260px;   /* you can resize all flags by changing these two lines */
+  height: 160px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ---------- France (Blue-White-Red, vertical) ---------- */
+.france { display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.france .stripe:nth-child(1) { background:#0055A4; } /* blue */
+.france .stripe:nth-child(2) { background:#FFFFFF; } /* white */
+.france .stripe:nth-child(3) { background:#EF4135; } /* red */
+
+/* ---------- China (Red with yellow stars - simple) ---------- */
+.china { background:#DE2910; }
+.china .star {
+  position: absolute;
+  color:#FFDE00;
+  line-height: 1;
+}
+.china .big { font-size: 54px; left: 22px; top: 18px; }
+.china .s1 { font-size: 22px; left: 88px; top: 22px; }
+.china .s2 { font-size: 22px; left: 104px; top: 46px; }
+.china .s3 { font-size: 22px; left: 104px; top: 78px; }
+.china .s4 { font-size: 22px; left: 88px;  top: 100px; }
+
+/* ---------- Italy (Green-White-Red, vertical) ---------- */
+.italy { display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.italy .stripe:nth-child(1) { background:#009246; } /* green */
+.italy .stripe:nth-child(2) { background:#FFFFFF; } /* white */
+.italy .stripe:nth-child(3) { background:#CE2B37; } /* red */
+
+/* ---------- Sweden (Blue with yellow cross) ---------- */
+.sweden { background:#006AA7; }
+.sweden .bar {
+  position: absolute;
+  background:#FECC00;
+}
+.sweden .vertical { width: 26px; height: 100%; left: 34%; top: 0; }
+.sweden .horizontal { height: 26px; width: 100%; top: 42%; left: 0; }
+
+/* ---------- Japan (White with red sun) ---------- */
+.japan { background:#FFFFFF; }
+.japan .sun {
+  width: 80px; height: 80px;
+  background:#BC002D;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ---------- Germany (Black-Red-Yellow, horizontal) ---------- */
+.germany { display: grid; grid-template-rows: 1fr 1fr 1fr; }
+.germany .stripe:nth-child(1) { background:#000000; } /* black */
+.germany .stripe:nth-child(2) { background:#DD0000; } /* red */
+.germany .stripe:nth-child(3) { background:#FFCE00; } /* yellow */
